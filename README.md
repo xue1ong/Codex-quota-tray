@@ -1,25 +1,25 @@
 ﻿# CodexQuotaTray
 
-[English](README.en.md) | Chinese
+English | [中文](README.zh_CN.md)
 
-Windows 托盘小工具，用于显示 Codex 的剩余额度和重置时间。
+A small Windows tray utility that shows the remaining Codex quota and reset time.
 
-## 使用
+## Usage
 
-1. 双击 `CodexQuotaTray.exe` 启动。
-2. 程序会保留托盘图标，同时在任务栏右下角托盘区左侧显示一条常驻状态：`剩余 xx%  重置 HH:mm`。
-3. 状态每 10 秒自动刷新一次。
-4. 常驻状态条使用白色字体，背景颜色按剩余容量变化：70~100 为 #31bd38，20~69 为 #bdae31，0~19 为 #bd3131。
-5. 左键单击托盘图标：弹出当前容量提示。
-6. 双击托盘图标或常驻状态条：打开详情窗口。
-7. 右键托盘图标或常驻状态条：刷新、复制状态、打开 Codex 数据目录、设置/取消开机自启、退出。
+1. Double-click `CodexQuotaTray.exe` to launch it.
+2. The app keeps a tray icon and shows a persistent status label near the system tray area on the right side of the taskbar: `Remaining xx%  Reset HH:mm`.
+3. The status refreshes automatically every 10 seconds.
+4. The persistent status label uses white text, and its background color changes by remaining quota: 70-100 is `#31bd38`, 20-69 is `#bdae31`, and 0-19 is `#bd3131`.
+5. Left-click the tray icon to show a tooltip with the current quota.
+6. Double-click the tray icon or the persistent status label to open the details window.
+7. Right-click the tray icon or the persistent status label to refresh, copy status, open the Codex data directory, enable or disable startup on login, or exit.
 
-## 数据来源
+## Data Source
 
-工具读取 `%USERPROFILE%\.codex\sessions\**\*.jsonl` 中最新的 `rate_limits` 记录，并按 `used_percent` 计算剩余百分比。
+The utility reads the latest `rate_limits` record from `%USERPROFILE%\.codex\sessions\**\*.jsonl`, then calculates the remaining percentage from `used_percent`.
 
-它不调用云端 API；Codex 产生新的本地 session 记录后，状态会在 10 秒内刷新。刚启动但没有数据显示时，先正常使用一次 Codex，再右键刷新。
+It does not call any cloud API. After Codex writes new local session records, the status refreshes within 10 seconds. If no data appears right after launch, use Codex once normally, then right-click and refresh.
 
-## 运行要求
+## Requirements
 
-当前版本依赖本机已安装的 .NET 9 Windows Desktop Runtime。你的电脑上已经有这个运行时。
+The current version requires the .NET 9 Windows Desktop Runtime to be installed on the machine.

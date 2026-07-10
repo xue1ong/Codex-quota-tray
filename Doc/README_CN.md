@@ -1,6 +1,6 @@
 ﻿# Codex Quota Tray
 
-English(../README.md) | 中文
+[English](../README.md) | 中文
 
 一个 Windows 系统托盘小工具，用来显示 Codex 的**剩余配额**与**距离下次重置的倒计时**，同时支持 **5 小时 (5h)** 与 **7 天 (7d)** 两个额度窗口。
 

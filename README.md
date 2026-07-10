@@ -162,32 +162,30 @@ The configuration file is `%APPDATA%\CodexQuotaTray\config.json` and is generate
 
 ```json
 {
-  "quotaSource": "OfficialApiUsage",
-  "refreshIntervalSeconds": 60,
   "lowQuotaThreshold": 10,
-
   "officialApi": {
-    "url": "https://example.com/codex/quota",
-    "token": "YOUR_TOKEN_HERE",
-    "timeoutSeconds": 10,
     "fiveHourRemainingJsonPath": "fiveHour.remainingPercent",
     "fiveHourResetTimeJsonPath": "fiveHour.resetTime",
     "sevenDayRemainingJsonPath": "sevenDay.remainingPercent",
-    "sevenDayResetTimeJsonPath": "sevenDay.resetTime"
+    "sevenDayResetTimeJsonPath": "sevenDay.resetTime",
+    "timeoutSeconds": 10,
+    "token": "",
+    "url": ""
   },
-
+  "quotaSource": "Mock",
+  "refreshIntervalSeconds": 10,
   "usageApi": {
+    "adminKey": "",
     "apiBase": "https://api.openai.com",
-    "adminKey": "YOUR_ADMIN_KEY_HERE",
-    "organizationId": "",
-    "projectId": "",
-    "timeoutSeconds": 15,
-    "lookbackDays": 1,
     "bucketWidth": "1d",
+    "fetchCompletions": true,
+    "fetchCosts": true,
     "groupBy": "",
     "limit": 7,
-    "fetchCompletions": true,
-    "fetchCosts": true
+    "lookbackDays": 1,
+    "organizationId": "",
+    "projectId": "",
+    "timeoutSeconds": 15
   }
 }
 ```

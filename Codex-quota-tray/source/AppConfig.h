@@ -46,7 +46,7 @@ struct UsageApiConfig {
 // 全局配置。
 struct AppConfig {
     ECodexQuotaSource quotaSource = ECodexQuotaSource::Mock;
-    int refreshIntervalSeconds = 60;             // 刷新间隔（秒），范围 5–3600
+    int refreshIntervalSeconds = 10;             // 刷新间隔（秒），范围 5–3600
     int lowQuotaThreshold = 10;                  // 低配额告警阈值（%），范围 0–100
     ApiConfig officialApi;
     UsageApiConfig usageApi;

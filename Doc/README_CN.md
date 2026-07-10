@@ -1,5 +1,7 @@
 ﻿# Codex Quota Tray
 
+English(../README.md) | 中文
+
 一个 Windows 系统托盘小工具，用来显示 Codex 的**剩余配额**与**距离下次重置的倒计时**，同时支持 **5 小时 (5h)** 与 **7 天 (7d)** 两个额度窗口。
 
 以 **Win32 / GDI+ / Shell / WinHTTP** 实现，不依赖 Qt、Electron、.NET。唯一的第三方依赖是 [nlohmann/json](https://github.com/nlohmann/json)（单头文件，已随源码内置于 `source/third_party/`），用于解析配置文件与数据源返回的 JSON。

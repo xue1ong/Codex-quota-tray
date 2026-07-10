@@ -1,5 +1,7 @@
 # Codex Quota Tray
 
+English | [中文](Doc/README_CN.md)
+
 A Windows system-tray utility that displays Codex **remaining quota** and a **countdown to the next reset**. It supports both the **5-hour (5h)** and **7-day (7d)** quota windows.
 
 Built with **Win32 / GDI+ / Shell / WinHTTP**, with no dependency on Qt, Electron, or .NET. The only third-party dependency is [nlohmann/json](https://github.com/nlohmann/json), a single-header library included in `source/third_party/`, used to parse configuration files and JSON returned by data sources.
